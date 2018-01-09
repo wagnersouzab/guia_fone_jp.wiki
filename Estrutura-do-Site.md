@@ -1,0 +1,15 @@
+- Sistema de login para o administrador
+- acesso restrito ao admin:
+    - Cadastro de Categorias (nome, imagem de ícone)
+    - Cadastro de Sub-Categorias (nome, imagem de ícone, categoria associada) 
+    - Cadastro de estabilicimentos (pessoa jurídica) (nome, título, descrição, texto de apresentação, telefone, celular, e-mail, site, facebook, endereço completo (vai ter mapa?), galeria de fotos)
+
+- Páginas do site
+    - Home
+        - Listagem das Categorias
+    - Categorias
+        - Listagem das Sub-Categorias
+    - Sub-Categorias
+        - Listagem dos estabilicimentos (pessoa jurídica)
+    - Estabilicimentos (pessoa jurídica)
+    - Página individual do Estabilicimento (com mais informações)
