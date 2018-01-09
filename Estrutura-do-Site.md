@@ -2,7 +2,7 @@
 - acesso restrito ao admin:
     - Cadastro de Categorias (nome, imagem de ícone)
     - Cadastro de Sub-Categorias (nome, imagem de ícone, categoria associada) 
-    - Cadastro de estabilicimentos (pessoa jurídica) (nome, título, descrição, texto de apresentação, telefone, celular, e-mail, site, facebook, endereço completo (vai ter mapa?), galeria de fotos)
+    - Cadastro de estabilicimentos (pessoa jurídica) (nome, título, descrição, texto de apresentação, telefone, celular, e-mail, site, facebook, endereço completo (vai ter mapa?), galeria de fotos, imagem do banner, url do banner)
 
 - Páginas do site
     - Home
